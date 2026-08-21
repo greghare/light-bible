@@ -231,11 +231,8 @@ private fun ToggleRow(
         horizontalArrangement = Arrangement.Start,
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        // LightIcons.TOGGLE_ON/OFF read backwards from their names: TOGGLE_OFF draws the
-        // knob on the right (the "on" position for a left-to-right switch), TOGGLE_ON draws
-        // it on the left. Swapped here so the glyph matches `checked` visually.
         LightIcon(
-            icon = if (checked) LightIcons.TOGGLE_OFF else LightIcons.TOGGLE_ON,
+            icon = if (checked) LightIcons.TOGGLE_STATE_ON else LightIcons.TOGGLE_STATE_OFF,
             size = 1.3f,
             contentDescription = if (checked) "$label on" else "$label off",
         )
