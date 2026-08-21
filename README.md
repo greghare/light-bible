@@ -2,6 +2,8 @@
 
 A simple, distraction-free Bible reading app for the Light Phone III, with ESV text and audio, verse highlighting, and search.
 
+<img width="2572" height="1027" alt="bible" src="https://github.com/user-attachments/assets/08d6ae31-0a7b-46a7-b784-1d7d7a0beed3" />
+
 ## Instructions
 
 1. **Download and install the APK.** Grab the latest release from the [releases page](https://github.com/greghare/light-bible/releases) and install it on your device.
