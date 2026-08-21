@@ -70,7 +70,9 @@ sealed interface LightServiceMethod<TRequest, TResponse> {
         @Serializable
         data class Response(
             // "😅😅😅😅😅😅" -> keyboard will parse out emoji code points
-            val emojisAsString: String?,
+            // default null: newer Light OS versions omit this key entirely when unset,
+            // rather than sending it as null, which fails decoding without a default.
+            val emojisAsString: String? = null,
             val displayVoice: Boolean,
             val enableKeyAnimation: Boolean,
             // optional for older sdk servers that omit this field
