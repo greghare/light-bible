@@ -70,6 +70,11 @@ object LightIcons {
         name = "bluetooth",
         drawableResource = R.drawable.ic_bluetooth_white,
     )
+    // Not in upstream light-sdk; used by the Bible app's own screens.
+    object BOOK_OPEN : LightIconConfiguration(
+        name = "open book",
+        drawableResource = R.drawable.ic_book_open_white,
+    )
     object CALL : LightIconConfiguration(
         name = "call",
         drawableResource = R.drawable.ic_call_white,
@@ -217,6 +222,15 @@ object LightIcons {
     object EMERGENCY : LightIconConfiguration(
         name = "emergency",
         drawableResource = R.drawable.ic_emergency_white,
+    )
+    // Not in upstream light-sdk; used by the Bible app's own screens.
+    object EYE : LightIconConfiguration(
+        name = "show",
+        drawableResource = R.drawable.ic_eye_white,
+    )
+    object EYE_OFF : LightIconConfiguration(
+        name = "hide",
+        drawableResource = R.drawable.ic_eye_off_white,
     )
     object FCC_MARK : LightIconConfiguration(
         name = "fcc mark",
