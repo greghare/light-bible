@@ -21,6 +21,11 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven {
+            name = "JitPack"
+            url = uri("https://jitpack.io")
+        }
+        // kept for older lp3keyboard:ui coordinate should anything still pin it
+        maven {
             name = "GitHubPackages-Keyboard"
             url = uri("https://maven.pkg.github.com/lightphone/light-keyboard")
             credentials {
